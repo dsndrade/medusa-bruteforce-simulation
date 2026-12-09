@@ -1,0 +1,10 @@
+# Logs de execução dos ataques (gerados localmente)
+*.log
+
+# Arquivos de reconhecimento gerados
+recon_*.txt
+smb_users_enumerados_*.txt
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
